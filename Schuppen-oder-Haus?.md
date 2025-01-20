@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/5a43aa7e-3807-4c42-8b34-41bd50a7ff61
 
 Zitat aus Divina Commedia (Göttliche Komödie) ca. 1307-1321; Inferno Canto III: Dante Alighieri
 
-**Straff interpretiert respektive übersetzt:** `Neutralisten, **Normopathen**, Systemlinge, **Regimelinge** sind im Himmel und **selbst in der Hölle nicht willkommen**, denn selbst Sünder **schauen auf sie herab**.`
+**Straff interpretiert respektive übersetzt:** Neutralisten, **Normopathen**, Systemlinge, **Regimelinge** sind im Himmel und **selbst in der Hölle nicht willkommen**, denn selbst Sünder **schauen auf sie herab**.
 
 **Dan Brown's Inferno macht in 180° Wendung nicht wirklich etwas schöneres daraus.**
 
