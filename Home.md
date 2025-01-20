@@ -1,28 +1,44 @@
 Welcome to the Artikel-278-VV wiki!
 
-Ed elli a me: «Questo misero modo
-tegnon l'anime triste di coloro
-che visser sanza 'nfamia e sanza lodo.
+Ed elli a me: «_Questo misero modo_
 
-Mischiate sono a quel cattivo coro
-de li angeli che non furon ribelli
-né fur fedeli a Dio, ma per sé fuoro.
+_tegnon l'anime triste di coloro_
 
-Caccianli i ciel per non esser men belli,
-né lo profondo inferno li riceve,
-ch'alcuna gloria i rei avrebber d'elli».
+_che visser sanza 'nfamia e sanza lodo._
 
-Und er zu mir: ,Die jammervolle Weise
-,Ist den elenden Seelen Jener eigen,
-,Die ohne Lob und ohne Schande lebten;
 
-,Vermischt sind sie mit jenem feigem Chore
-,Der Engel, welche nicht Empörer waren,
-,Noch Gott getreu, für sich gesondert bleibend.
+_Mischiate sono a quel cattivo coro_
 
-,Nicht seinen Glanz zu trüben, stiess der Himmel
-,Sie aus, noch nimmt sie auf die tiefe Hölle,
-,Weil Sünder stolz auf sie doch blicken könnten.'
+_de li angeli che non furon ribelli_
+
+_né fur fedeli a Dio, ma per sé fuoro._
+
+_Caccianli i ciel per non esser men belli,_
+
+_né lo profondo inferno li riceve,_
+
+_ch'alcuna gloria i rei avrebber d'elli_».
+
+
+Und er zu mir: `,Die jammervolle Weise`
+
+`,Ist den elenden Seelen Jener eigen,`
+
+`,Die ohne Lob und ohne Schande lebten;`
+
+`,Vermischt sind sie mit jenem feigem Chore`
+
+`,Der Engel, welche nicht Empörer waren,`
+
+`,Noch Gott getreu, für sich gesondert bleibend.`
+
+
+`,Nicht seinen Glanz zu trüben, stiess der Himmel`
+
+`,Sie aus, noch nimmt sie auf die tiefe Hölle,`
+
+`,Weil Sünder stolz auf sie doch blicken könnten.'`
+
 
 Zitat aus Divina Commedia (Göttliche Komödie) ca. 1307-1321; Inferno Canto III: Dante Alighieri
 
