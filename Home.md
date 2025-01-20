@@ -20,6 +20,10 @@ _né lo profondo inferno li riceve,_
 _ch'alcuna gloria i rei avrebber d'elli_».
 
 
+https://github.com/user-attachments/assets/5a43aa7e-3807-4c42-8b34-41bd50a7ff61
+
+
+
 Und er zu mir: `,Die jammervolle Weise`
 
 `,Ist den elenden Seelen Jener eigen,`
