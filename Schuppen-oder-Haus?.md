@@ -1,8 +1,6 @@
-# Schuppen oder Haus?
+# Krieg oder Frieden?
 
-## Krieg oder Frieden?
-
-### Haben oder Sein?
+## Haben oder Sein?
 
 Eine Quellen-Sammlung des Deutschen Bundesrechtes mit Nachweisen, Faksimiles, Beilagen und teilweiser
 Transkribierungen als Erweiterung und Bereicherung zur Denkschrift zum Bundesrecht vom 13.01.2023 und
