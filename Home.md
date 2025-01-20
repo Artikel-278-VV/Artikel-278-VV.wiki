@@ -1,4 +1,12 @@
-Welcome to the Artikel-278-VV wiki!
+# Schuppen oder Haus?
+
+## Krieg oder Frieden?
+
+### Haben oder Sein?
+
+Eine Quellen-Sammlung des Deutschen Bundesrechtes mit Nachweisen, Faksimiles, Beilagen und teilweiser
+Transkribierungen als Erweiterung und Bereicherung zur Denkschrift zum Bundesrecht vom 13.01.2023 und
+zur Arbeitserleichterung und Faktenbasis (Grundlagenwissen 1815 - 1871/2024 mvwN) zur freyen Verfügung.
 
 Ed elli a me: «_Questo misero modo_
 
